@@ -1,11 +1,9 @@
 <root main_tree_to_execute = "MainTree" BTCPP_format="4">
   <BehaviorTree ID="MainTree">
-    <Sequence name="Exemplo">
-      
-      <GoToPoint robot_id="0" x="1200.0" y="500.0" />
-      
-      
-      
-    </Sequence>
+    <Parallel>
+      <GoToPoint robot_id="0" />
+      <GoToPoint robot_id="1" />
+      <GoToPoint robot_id="2" />
+    </Parallel>
   </BehaviorTree>
 </root>
